@@ -14,5 +14,7 @@ testNG+excel+selenium的一个ui测试框架
 
 -点击生成页面元素，再导入场景生成用例生成场景
 
+![image](https://user-images.githubusercontent.com/42064777/231996865-6b465391-5b8c-44c9-aa77-d0055c8162ea.png)
+
 
 个人特定方法添加到applicationActions里
